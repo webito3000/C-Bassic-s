@@ -1,0 +1,14 @@
+C:\Users\Imagina\source\repos\Mi primera cagada\Mi primera cagada\bin\Debug\net8.0\Mi primera cagada.exe
+C:\Users\Imagina\source\repos\Mi primera cagada\Mi primera cagada\bin\Debug\net8.0\Mi primera cagada.deps.json
+C:\Users\Imagina\source\repos\Mi primera cagada\Mi primera cagada\bin\Debug\net8.0\Mi primera cagada.runtimeconfig.json
+C:\Users\Imagina\source\repos\Mi primera cagada\Mi primera cagada\bin\Debug\net8.0\Mi primera cagada.dll
+C:\Users\Imagina\source\repos\Mi primera cagada\Mi primera cagada\bin\Debug\net8.0\Mi primera cagada.pdb
+C:\Users\Imagina\source\repos\Mi primera cagada\Mi primera cagada\obj\Debug\net8.0\Mi primera cagada.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Imagina\source\repos\Mi primera cagada\Mi primera cagada\obj\Debug\net8.0\Mi primera cagada.AssemblyInfoInputs.cache
+C:\Users\Imagina\source\repos\Mi primera cagada\Mi primera cagada\obj\Debug\net8.0\Mi primera cagada.AssemblyInfo.cs
+C:\Users\Imagina\source\repos\Mi primera cagada\Mi primera cagada\obj\Debug\net8.0\Mi primera cagada.csproj.CoreCompileInputs.cache
+C:\Users\Imagina\source\repos\Mi primera cagada\Mi primera cagada\obj\Debug\net8.0\Mi primera cagada.dll
+C:\Users\Imagina\source\repos\Mi primera cagada\Mi primera cagada\obj\Debug\net8.0\refint\Mi primera cagada.dll
+C:\Users\Imagina\source\repos\Mi primera cagada\Mi primera cagada\obj\Debug\net8.0\Mi primera cagada.pdb
+C:\Users\Imagina\source\repos\Mi primera cagada\Mi primera cagada\obj\Debug\net8.0\Mi primera cagada.genruntimeconfig.cache
+C:\Users\Imagina\source\repos\Mi primera cagada\Mi primera cagada\obj\Debug\net8.0\ref\Mi primera cagada.dll

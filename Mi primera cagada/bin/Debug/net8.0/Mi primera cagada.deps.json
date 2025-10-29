@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Mi primera cagada/1.0.0": {
+        "runtime": {
+          "Mi primera cagada.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Mi primera cagada/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

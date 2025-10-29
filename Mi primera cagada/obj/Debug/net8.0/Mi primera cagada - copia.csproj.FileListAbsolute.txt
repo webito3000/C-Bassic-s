@@ -1,0 +1,14 @@
+C:\Users\Imagina\source\repos\Mi primera cagada\Mi primera cagada\bin\Debug\net8.0\Mi primera cagada - copia.exe
+C:\Users\Imagina\source\repos\Mi primera cagada\Mi primera cagada\bin\Debug\net8.0\Mi primera cagada - copia.deps.json
+C:\Users\Imagina\source\repos\Mi primera cagada\Mi primera cagada\bin\Debug\net8.0\Mi primera cagada - copia.runtimeconfig.json
+C:\Users\Imagina\source\repos\Mi primera cagada\Mi primera cagada\bin\Debug\net8.0\Mi primera cagada - copia.dll
+C:\Users\Imagina\source\repos\Mi primera cagada\Mi primera cagada\bin\Debug\net8.0\Mi primera cagada - copia.pdb
+C:\Users\Imagina\source\repos\Mi primera cagada\Mi primera cagada\obj\Debug\net8.0\Mi primera cagada - copia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Imagina\source\repos\Mi primera cagada\Mi primera cagada\obj\Debug\net8.0\Mi primera cagada - copia.AssemblyInfoInputs.cache
+C:\Users\Imagina\source\repos\Mi primera cagada\Mi primera cagada\obj\Debug\net8.0\Mi primera cagada - copia.AssemblyInfo.cs
+C:\Users\Imagina\source\repos\Mi primera cagada\Mi primera cagada\obj\Debug\net8.0\Mi primera cagada - copia.csproj.CoreCompileInputs.cache
+C:\Users\Imagina\source\repos\Mi primera cagada\Mi primera cagada\obj\Debug\net8.0\Mi primera cagada - copia.dll
+C:\Users\Imagina\source\repos\Mi primera cagada\Mi primera cagada\obj\Debug\net8.0\refint\Mi primera cagada - copia.dll
+C:\Users\Imagina\source\repos\Mi primera cagada\Mi primera cagada\obj\Debug\net8.0\Mi primera cagada - copia.pdb
+C:\Users\Imagina\source\repos\Mi primera cagada\Mi primera cagada\obj\Debug\net8.0\Mi primera cagada - copia.genruntimeconfig.cache
+C:\Users\Imagina\source\repos\Mi primera cagada\Mi primera cagada\obj\Debug\net8.0\ref\Mi primera cagada - copia.dll
